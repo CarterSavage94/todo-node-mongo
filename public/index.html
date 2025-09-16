@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Todo App</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    .todo { display:flex; gap:0.5rem; align-items:center; margin:0.5rem 0; }
+    .todo input[type=text]{flex:1;padding:0.5rem;}
+    button { padding:0.5rem 0.75rem; }
+    .completed { text-decoration: line-through; color: #777; }
+  </style>
+</head>
+<body>
+  <h1>Todo App</h1>
+  <form id="newForm">
+    <input id="newTitle" type="text" placeholder="Add a todo..." required />
+    <button>Add</button>
+  </form>
+  <div id="list"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
